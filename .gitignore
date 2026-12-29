@@ -1,0 +1,52 @@
+# 词典数据（不随代码上传，通过 GitHub Release Assets 分发）
+data/*.trie
+data/*.bin
+data/*.db
+data/*.fst
+data/*.txt
+data/*.json
+data/*.csv
+!data/README.md
+
+# 构建产物
+build/
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Flutter
+apps/dict_flutter/.dart_tool/
+apps/dict_flutter/.packages
+apps/dict_flutter/.flutter-plugins
+apps/dict_flutter/.flutter-plugins-dependencies
+apps/dict_flutter/pubspec.lock
+apps/dict_flutter/ios/Pods/
+apps/dict_flutter/ios/.symlinks/
+apps/dict_flutter/android/.gradle/
+apps/dict_flutter/android/local.properties
+apps/dict_flutter/macos/Pods/
+apps/dict_flutter/windows/flutter/ephemeral/
+apps/dict_flutter/linux/flutter/ephemeral/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+.venv*/
+venv/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 测试数据
+test/data/
+test/*.tmp
